@@ -1,0 +1,4 @@
+# SolidCraft/OS temporary files
+*.tmp
+~$*
+Thumbs.db
