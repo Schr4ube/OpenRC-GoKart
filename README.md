@@ -54,7 +54,18 @@ still in the Git history.
 
 ## Credits
 
-- **OpenRC GoKart:** based on the OpenRC project. Original model and print files:
+- **OpenRC:** The OpenRC GoKart reuses parts and ideas from the OpenRC project by
+  Daniel Norée (barspin). The OpenRC F1 car is published under
+  [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/):
+  https://www.thingiverse.com/thing:1193309
+- **Motor cover:** "RC Engine Cover for Go-Kart" by DW1988 on Thingiverse, released
+  under a Creative Commons license: https://www.thingiverse.com/thing:4136574
+  `source/step/Motor-V2.step` is the CAD assembly of this cover.
+- **Print files and build notes:**
   https://www.printables.com/model/56062-openrc-gokart
-- **Motor cover:** `Motor-V2.step` was made by another author (named "dirk" in the
-  file header).
+
+## Usage
+
+This design was published to be used and printed free of charge and not to be
+distributed or sold for profit. Parts from other authors (see Credits) keep their own
+licenses.
